@@ -66,6 +66,8 @@ class DatabaseSeeder extends Seeder
             ['name' => 'Express.js', 'category' => 'technical', 'level' => 50],
             ['name' => 'HTML/CSS', 'category' => 'technical', 'level' => 75],
             ['name' => 'CodeIgniter 4', 'category' => 'technical', 'level' => 55],
+            ['name' => 'Laravel', 'category' => 'technical', 'level' => 40],
+            ['name' => 'Vue.js', 'category' => 'technical', 'level' => 40],
             ['name' => 'Windows Server', 'category' => 'tool', 'level' => 65],
             ['name' => 'VirtualBox', 'category' => 'tool', 'level' => 60],
             ['name' => 'Espanol', 'category' => 'language', 'level' => 100],
